@@ -1,0 +1,23 @@
+# Raw data and caches (not needed by the app)
+Data/
+cache/
+archive/
+food_price_dataset_2016_2022.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Freebuff / local
+.freebuff/
+.streamlit/secrets.toml
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
