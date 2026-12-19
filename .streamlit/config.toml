@@ -3,7 +3,7 @@ headless = true
 port = 8501
 
 [theme]
-primaryColor = "#2e7d32"
-backgroundColor = "#ffffff"
-secondaryBackgroundColor = "#f0f2f6"
-textColor = "#262730"
+primaryColor = "#00695C"
+backgroundColor = "#FFF8E7"
+secondaryBackgroundColor = "#E0F2F1"
+textColor = "#00332E"
