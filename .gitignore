@@ -3,6 +3,7 @@ Data/
 cache/
 archive/
 food_price_dataset_2016_2022.csv
+food_price_dataset_2016_2022_labeled.csv
 
 # Python
 __pycache__/

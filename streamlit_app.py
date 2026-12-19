@@ -16,8 +16,14 @@ st.set_page_config(page_title="Food Price Spike Predictor", page_icon="🌾", la
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv(BASE / "food_price_dataset_2016_2022_labeled.csv")
-    df["month"] = pd.to_datetime(df["month"])
+    pq = BASE / "food_price_dataset_2016_2022_labeled.parquet"
+    if pq.exists():
+        df = pd.read_parquet(pq)
+    else:
+        df = pd.read_csv(BASE / "food_price_dataset_2016_2022_labeled.csv")
+        df["month"] = pd.to_datetime(df["month"])
+    if not pd.api.types.is_datetime64_any_dtype(df["month"]):
+        df["month"] = pd.to_datetime(df["month"])
     return df
 
 
